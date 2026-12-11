@@ -1,6 +1,6 @@
 # ♟️ Agent échecs IA
 
-Un chatbot d'échecs interactif développé avec **Streamlit**, **LangGraph**, **Ollama** et **MCP**. Il permet de discuter avec une IA et de jouer contre **Stockfish** depuis une interface web.
+Un chatbot d'échecs interactif développé avec **Streamlit**, **LangGraph**, **Ollama** et **MCP**. Il permet de discuter avec une IA équipée avec **Stockfish** depuis une interface web.
 
 ## Fonctionnalités
 
